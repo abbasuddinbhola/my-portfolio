@@ -1,0 +1,234 @@
+
+{
+  "Navbar": {
+  "brandName": "ABBASUDDIN",
+  "brandRole": "WEB DEVELOPER",
+  "home": "Home",
+  "about": "About",
+  "skills": "Skills",
+  "projects": "Projects",
+  "education": "Education",
+  "contact": "Contact",
+  "talk": "Let's Talk",
+  "openMenu": "Open navigation menu",
+  "closeMenu": "Close navigation menu",
+  "language": "Language",
+  "changeLanguage": "Change website language"
+},
+  "Hero": {
+    "badge": "Frontend Web Developer",
+    "heading": "Building Digital",
+    "headingHighlight": "Experiences That Matter.",
+    "description": "I build modern, responsive and user-friendly web applications using React, Next.js and TypeScript. My focus is on creating clean interfaces and meaningful digital experiences.",
+    "viewProjects": "View Projects",
+    "downloadCV": "Download CV",
+    "contactText": "Have a project in mind? Let's talk",
+    "findMe": "Find me on",
+    "imageAlt": "Frontend Web Developer Profile",
+    "floatingTitle": "Frontend Development",
+    "floatingDescription": "Creating modern web experiences"
+  },
+  "About": {
+    "label": "ABOUT ME",
+    "heading": "A Little About",
+    "headingHighlight": "Me",
+    "description": "I enjoy turning ideas into clean, responsive and user-friendly web experiences. I focus on writing maintainable code and continuously improving my frontend development skills.",
+    "introTitle": "Creating Modern Web Experiences",
+    "introHighlight": "With Purpose.",
+    "introDescription": "I work with modern frontend technologies such as React, Next.js, TypeScript and Tailwind CSS to create responsive and interactive web interfaces.",
+    "introDetails": "I believe good development is not only about making a website look beautiful. It is also about making it easy to use, accessible and maintainable. I enjoy learning new concepts and applying them through practical projects.",
+    "bottomText": "Always learning, always building.",
+    "focusAreas": {
+      "responsiveDesign": {
+        "title": "Responsive Design",
+        "description": "Layouts that work across different screen sizes."
+      },
+      "userExperience": {
+        "title": "User Experience",
+        "description": "Simple, accessible and user-friendly interfaces."
+      },
+      "problemSolving": {
+        "title": "Problem Solving",
+        "description": "Finding practical solutions through clean code."
+      }
+    },
+    "highlights": {
+      "cleanDevelopment": {
+        "title": "Clean Development",
+        "description": "Writing clean, organized and maintainable code to build reliable web applications."
+      },
+      "continuousLearning": {
+        "title": "Continuous Learning",
+        "description": "Exploring modern technologies and improving my development skills through practice."
+      },
+      "careerFocus": {
+        "title": "Career Focus",
+        "description": "Growing as a professional frontend developer and building meaningful digital products."
+      }
+    }
+  },
+  "Skills": {
+    "label": "MY SKILLS",
+    "heading": "My Technical",
+    "headingHighlight": "Expertise",
+    "description": "The technologies and tools I use to build responsive, modern and user-friendly web applications.",
+    "categoryLabel": "SKILL CATEGORY",
+    "bottomText": "Always learning, practicing and",
+    "bottomHighlight": "improving my skills.",
+    "levels": {
+      "experienced": "Experienced",
+      "intermediate": "Intermediate",
+      "learning": "Learning"
+    },
+    "categories": {
+      "frontend": {
+        "title": "Frontend Development",
+        "description": "Building modern and interactive user interfaces."
+      },
+      "uiStyling": {
+        "title": "UI & Styling",
+        "description": "Creating responsive and attractive web designs."
+      },
+      "stateManagement": {
+        "title": "State Management",
+        "description": "Managing application data and state."
+      },
+      "backend": {
+        "title": "Backend Development",
+        "description": "Working with server-side technologies and databases."
+      },
+      "versionControl": {
+        "title": "Version Control",
+        "description": "Managing code and collaborating with Git."
+      }
+    }
+  },
+  "Projects": {
+    "label": "MY WORK",
+    "heading": "Featured",
+    "headingHighlight": "Projects",
+    "description": "Explore some of my recent projects and the technologies I use to build modern web applications.",
+    "filters": {
+      "all": "All",
+      "react": "React",
+      "nextjs": "Next.js"
+    },
+    "projectPreview": "Project Preview",
+    "viewDetails": "View Details",
+    "noProjects": "No Projects Found",
+    "noProjectsDescription": "No projects available in this category yet."
+  },
+  "ProjectDetails": {
+    "backToProjects": "Back to Projects",
+    "overview": "Project Overview",
+    "keyFeatures": "Key Features",
+    "technologies": "Technologies Used",
+    "developmentProcess": "DEVELOPMENT PROCESS",
+    "challengesSolutions": "Challenges & Solutions",
+    "challengesDescription": "Some challenges I faced during development and how I solved them.",
+    "challenge": "Challenge",
+    "mySolution": "My Solution",
+    "liveExperience": "LIVE EXPERIENCE",
+    "livePreview": "Live Website Preview",
+    "liveDescription": "Explore the actual website below.",
+    "openWebsite": "Open Full Website",
+    "githubRepository": "GitHub Repository",
+    "liveDemo": "Live Demo"
+  },
+  "Education": {
+    "label": "MY JOURNEY",
+    "heading": "Education &",
+    "headingHighlight": "Learning",
+    "description": "My educational background and continuous learning journey.",
+    "items": {
+      "academic": {
+        "label": "ACADEMIC BACKGROUND",
+        "title": "Academic Education",
+        "institution": "Your School / College / University",
+        "period": "Your Study Period",
+        "description": "Add your academic qualification and details here."
+      },
+      "professional": {
+        "label": "PROFESSIONAL LEARNING",
+        "title": "Frontend Development",
+        "institution": "Self Learning & Online Courses",
+        "period": "Present",
+        "description": "Learning JavaScript, React, Next.js, TypeScript and modern web development."
+      }
+    },
+    "bottomText": "Every day is an opportunity to learn something",
+    "bottomHighlight": "new and grow."
+  },
+  "Contact": {
+    "label": "CONTACT ME",
+    "heading": "Let's Work",
+    "headingHighlight": "Together",
+    "description": "Have a project or opportunity in mind? Feel free to get in touch. I'd love to hear from you.",
+    "getInTouch": "Get In Touch",
+    "introDescription": "I'm always open to discussing new projects, creative ideas, and opportunities to be part of your vision.",
+    "info": {
+      "email": {
+        "title": "Email"
+      },
+      "phone": {
+        "title": "Phone"
+      },
+      "location": {
+        "title": "Location"
+      }
+    },
+    "availability": {
+      "title": "Open to New Opportunities",
+      "description": "Feel free to contact me for collaboration or frontend development opportunities."
+    },
+    "form": {
+      "heading": "Send Me a",
+      "headingHighlight": "Message",
+      "description": "Fill out the form below and let's start a conversation.",
+      "name": "Your Name",
+      "namePlaceholder": "Enter your name",
+      "email": "Your Email",
+      "emailPlaceholder": "Enter your email",
+      "message": "Your Message",
+      "messagePlaceholder": "Write your message here...",
+      "submit": "Send Message",
+      "sending": "Sending...",
+      "footer": "I'll get back to you as soon as possible.",
+      "success": "Your message has been sent successfully. Thank you for reaching out!",
+      "sendError": "Failed to send your message. Please try again."
+    },
+    "validation": {
+      "name": "Please enter a valid name (at least 2 characters).",
+      "email": "Please enter a valid email address.",
+      "message": "Your message must contain at least 10 characters."
+    }
+  },
+  "Footer": {
+    "logoName": "ABBASUDDIN",
+    "logoRole": "WEB DEVELOPER",
+    "description": "Building modern, responsive and user-friendly web experiences with creativity and passion.",
+    "role": "Frontend Web Developer",
+    "quickLinks": "Quick Links",
+    "links": {
+      "home": "Home",
+      "about": "About",
+      "skills": "Skills",
+      "projects": "Projects",
+      "education": "Education",
+      "contact": "Contact"
+    },
+    "connectTitle": "Let's Connect",
+    "connectDescription": "Feel free to connect with me on social media and let's build something amazing together.",
+    "copyright": "All rights reserved.",
+    "designed": "Designed & Developed with",
+    "byMe": "by Me",
+    "backToTop": "Back to Top"
+  },
+  "Metadata": {
+  "title": "Frontend Web Developer | Portfolio",
+  "description": "Explore my portfolio showcasing modern web development projects, technical skills and experience with React, Next.js and TypeScript.",
+  "keywords": "Frontend Developer, React Developer, Next.js Developer, JavaScript, TypeScript, Web Developer Portfolio",
+  "ogTitle": "Frontend Web Developer Portfolio",
+  "ogDescription": "Explore my projects, technical skills and journey as a Frontend Web Developer."
+}
+}
